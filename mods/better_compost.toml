@@ -1,0 +1,45 @@
+id = "better_compost"
+kind = "native-mod"
+name = "Better Compost"
+summary = "A bag that composts in your inventory, composters that work on their own, and more things to compost."
+description = """
+**Compost Bag**
+
+Composts items right in your inventory and holds up to 128 bone meal.
+- Pick up the bag and right-click a stack to compost all of it, or right-click the bag with an item to compost one.
+- Right-click the bag with an empty pointer to take out a stack of bone meal.
+- Use it on crops like bone meal. Dispensers can do that too.
+- Sneak and right-click a chest to empty the bag into it.
+
+**Auto Composter**
+
+Takes compostable items from the container above it and puts bone meal into the one below. Anything that can't be composted stays where it is. Hoppers and pipes work too, and a comparator reads how full it is.
+
+**Industrial Composter**
+
+An Auto Composter with room for energy and water. Energy makes it twice as fast, and water gives every item a 10% better chance to add a layer. It works without them too, just like the Auto Composter. Fill it with water from a bucket or a pipe.
+
+**More things to compost**
+
+Rotten flesh, poisonous potatoes, bamboo, dead bushes, corals and coral fans. They work in the normal composter as well.
+
+**Credits**
+
+The bag and its pictures come from [Compost Bag](https://modrinth.com/mod/compost-bag) by dhyces (MIT). The list of new things to compost follows [Better Composter](https://modrinth.com/mod/better-composter) by Shadow_Ua (MIT). The automatic composters are inspired by [Auto Composter](https://www.curseforge.com/minecraft/mc-mods/auto-composter), with none of its code or textures."""
+authors = ["D4ntyk"]
+owners = ["D4ntyk"]
+owner_ids = [75604885]
+license = "MIT"
+source = "https://github.com/D4ntyk/better-compost-horizon"
+icon = "icons/better_compost.png"
+screenshots = ["screenshots/better_compost/farm.jpg", "screenshots/better_compost/bag.png", "screenshots/better_compost/crafting.png"]
+categories = ["game-mechanics", "technology", "utility"]
+tags = ["compost", "composter", "bone-meal", "farming", "automation", "bag", "energy", "hopper", "recycling", "vanilla-plus"]
+
+[[versions]]
+version = "0.1.0"
+published = "2027-01-02"
+game = "26.4.1"
+file = "better_compost.hmod"
+sha256 = "ecd07da660d70ab9618f09f917369a04dbe37f5db9d347ef25355b259039f934"
+changelog = "First published version. For Nightly 2026-12-29 (fbf1ec3), Minecraft 26.4.1."
